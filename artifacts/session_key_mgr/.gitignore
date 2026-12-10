@@ -1,0 +1,7 @@
+build/
+*.o
+*.a
+*.so
+*.d
+acceptance.log
+verify/*.log

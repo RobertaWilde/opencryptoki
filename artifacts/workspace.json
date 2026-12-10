@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid76697",
+  "B": "/home/dev/feedback/uid76697",
+  "sha": "6c419b02f3aa646c97ae68ebd534ee4eb50807ab",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "opencryptoki",
+    "repo": "opencryptoki",
+    "sha": "6c419b02f3aa646c97ae68ebd534ee4eb50807ab"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "opencryptoki",
+    "cloneUrl": "https://github.com/RobertaWilde/opencryptoki.git"
+  },
+  "at": "2026-12-10T07:15:06.079Z"
+}
